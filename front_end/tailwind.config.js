@@ -8,6 +8,10 @@ export default {
     extend: {
       backgroundImage:{
         'sample':"../../assets/images/flag.png"
+      },
+      fontFamily:{
+        poppins:"Poppins, sans-serif",
+        roboto:"Roboto, sans-serif"
       }
     },
   },
